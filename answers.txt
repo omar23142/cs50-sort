@@ -1,11 +1,21 @@
-sort1 uses: TODO
+sort1 uses: bubble sort
 
-How do you know?: TODO
+How do you know?:
+0.081 to sort random5000.txt, 0.211 to sort random10000.txt,  7.827 to sort random50000.txt ,
+0.079 to sort sorted5000.txt , 0.114 to sort sorted10000.txt ,0.478  to sort sorted50000.txt ,          best
+0.088 to sort reversed5000.txt ,0.259 to sort reversed10000.txt , 5.951 to sort reversed50000.txt ,     worst
 
-sort2 uses: TODO
+sort2 uses: merge sort
 
-How do you know?: TODO
+How do you know?:
+0.034 to sort random5000.txt, 0.080 to sort random10000.txt, 0.859 to sort random50000.txt ,
+0.045 to sort sorted5000.txt , 0.071 to sort sorted10000.txt , 1.996 to sort sorted50000.txt ,          best
+0.040 to sort reversed5000.txt ,0.142 to sort reversed10000.txt , 1.926  to sort reversed50000.txt ,    worst
 
-sort3 uses: TODO
+sort3 uses: selection sort
 
-How do you know?: TODO
+How do you know?:
+0.051 to sort random5000.txt , 0.136 to sort random10000.txt ,  0.060  to sort random50000.txt ,
+0.051 to sort sorted5000.txt , 0.150 to sort sorted10000.txt , 3.902 to sort sorted50000.txt ,          best
+0.067 to sort reversed5000.txt , 0.160 to sort reversed10000.txt , 4.399  to sort reversed50000.txt ,   worst
+
